@@ -1,0 +1,8 @@
+CREATE TABLE abc (
+    id NUMBER PRIMARY KEY,
+    name VARCHAR2(100) NOT NULL,
+    registration_date DATE
+);
+
+INSERT INTO abc (id, name, registration_date)
+VALUES (1, 'Sample Name', SYSDATE);
